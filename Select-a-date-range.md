@@ -2,7 +2,7 @@ Use 2 calenderfields and create the dependcy. If a date in the first fiel `ctrl_
 
 Add a field of type "HTML code" to the form with the following content:
 
-````
+```javascript
 <script>
 jQuery(function($) {
 	$( document ).ready(function() {
@@ -12,11 +12,11 @@ jQuery(function($) {
 	});
 });
 </script>
-````
+```
 
 If the second date should always be +1 day of the selected date:
 
-````
+```javascript
 <script>
 jQuery(function($) {
 	$( document ).ready(function() {
@@ -27,4 +27,4 @@ jQuery(function($) {
 	});
 });
 </script>
-````
+```
