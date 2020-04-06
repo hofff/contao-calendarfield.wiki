@@ -13,3 +13,18 @@ jQuery(function($) {
 });
 </script>
 ````
+
+If the second date should always be +1 day of the selected date:
+
+````
+<script>
+jQuery(function($) {
+	$( document ).ready(function() {
+	    $("#ctrl_19").datepicker().on( "change", function() {
+			var date = $.datepicker.parseDate( "dd.mm.yy", this.value);
+			$("#ctrl_20").datepicker( "option", "minDate", new Date(date.getFullYear(), date.getMonth(), date.getDate() + 1));
+	    });
+	});
+});
+</script>
+````
