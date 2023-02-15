@@ -1,6 +1,6 @@
 To only have a month picker follow this instruction:
 
-- make acopy of the `form_calendarfield` template
+- make a copy of the `form_calendarfield` template
 - add the JavaScript after the `flatpickr.min.js` injection at the top of the template
 
   `$GLOBALS['TL_JAVASCRIPT'][] = 'bundles/hofffcalendarfield/flatpickr/plugins/monthSelect/index.js';`
